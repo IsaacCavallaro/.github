@@ -1,0 +1,29 @@
+name: Maintenance
+description: Report dependency, CI, documentation, or repository hygiene work.
+title: "Maintenance: "
+labels: ["maintenance"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Dependency update
+        - CI or build
+        - Documentation
+        - Repository hygiene
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the maintenance work and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Suggested validation
+      description: Tests, commands, checks, or manual review steps.
